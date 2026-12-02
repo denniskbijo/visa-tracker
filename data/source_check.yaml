@@ -4,7 +4,7 @@
 # last_checked. If any marker is missing it opens an issue and leaves
 # last_checked alone. `make check-sources` still fails when last_checked
 # is older than max_age_days.
-last_checked: "2026-11-15"
+last_checked: "2026-12-02"
 max_age_days: 45
 
 sources:
